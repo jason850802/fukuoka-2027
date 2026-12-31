@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fukuoka-2027-v1';
+const CACHE_NAME = 'fukuoka-2027-v2';
 const ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', event => {
