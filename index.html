@@ -1,0 +1,719 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="福岡蜜月">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f7f2ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%238a3b2e'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23f7f2ea' font-family='sans-serif'%3E福%3C/text%3E%3C/svg%3E">
+<title>福岡・由布院蜜月行程 2027/01/05–01/12</title>
+<style>
+:root{--bg:#f7f2ea;--card:#fff;--ink:#2b2b2b;--brand:#8a3b2e;--accent:#c96f4a;--link:#175a7a;--muted:#666;--line:#ece4da}
+*{box-sizing:border-box}
+body{font-family:"Noto Sans TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:0 0 60px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,252,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px 12px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a,.nav button{flex:0 0 auto;appearance:none;border:none;font-family:inherit;cursor:pointer;text-decoration:none;font-size:13px;font-weight:600;color:var(--brand);background:#f3e6db;padding:6px 11px;border-radius:999px;white-space:nowrap;transition:background .15s}
+.nav a:hover,.nav a:active,.nav button:hover,.nav button:active{background:var(--brand);color:#fff}
+.nav a.nav-em,.nav button.nav-em{background:#e7f1f6;color:#144d68}
+.jump-btn{appearance:none;display:inline-flex;align-items:center;gap:3px;padding:3px 10px;margin:3px 0 2px 4px;border:1px solid #175a7a;background:#f0f7fa;color:#175a7a;border-radius:999px;font-size:12px;font-weight:600;font-family:inherit;text-decoration:none;cursor:pointer;vertical-align:middle;white-space:nowrap}
+.jump-btn:active{background:#175a7a;color:#fff}
+.jump-inline{appearance:none;border:none;background:none;padding:0 2px;margin:0;color:#175a7a;font-size:inherit;font-weight:700;font-family:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+h3[id]{scroll-margin-top:64px}
+@keyframes jumpFlash{0%{background:#fff0c2}100%{background:transparent}}
+.jump-flash{animation:jumpFlash 1.4s ease-out;border-radius:8px}
+.back-fab{position:fixed;right:14px;bottom:18px;z-index:200;appearance:none;border:none;background:var(--brand);color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:10px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:pointer;display:none}
+.back-fab.show{display:inline-flex;align-items:center;gap:4px}
+.wrap{max-width:880px;margin:auto;padding:18px 18px 0}
+h1{text-align:center;color:var(--brand);letter-spacing:2px;margin:8px 0 6px;font-size:26px}
+.sub{text-align:center;color:#666;margin-bottom:14px;font-size:14px;line-height:1.8}
+.toolbar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 20px}
+.btn{appearance:none;border:1px solid #d5bfa9;background:#fff;color:var(--brand);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+.btn:hover{background:#f3e6db}
+.day,.panel{background:var(--card);border-radius:16px;padding:18px 20px;margin:22px 0;box-shadow:0 2px 10px rgba(0,0,0,.06);border-left:6px solid var(--accent);scroll-margin-top:62px}
+.panel{border-left-color:#175a7a}
+.panel.warn{border-left-color:#c44536;background:#fffaf7}
+.day h2,.panel h2{margin:0 0 8px;color:var(--brand);font-size:19px}
+.panel h2{color:#175a7a}
+.panel.warn h2{color:#a72c20}
+.day h3,.panel h3{margin:14px 0 6px;color:#5a2d20;font-size:15px}
+.tag{display:inline-block;background:#f3e2d8;color:var(--brand);border-radius:20px;padding:2px 9px;font-size:12px;margin:2px 0 2px 4px;font-weight:600;vertical-align:middle;white-space:nowrap}
+.ok{background:#e2f0e4;color:#2e6b3e}
+.wait{background:#fdf0d5;color:#8a6d1a}
+.cash{background:#fde2de;color:#a52a1e}
+.beer{background:#fef3c7;color:#92400e}
+.res-list,.cash-list{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.res-card,.cash-card{background:#faf8f5;border:1px solid #ece3d8;border-radius:12px;padding:10px 12px}
+.res-card.is-ok{border-left:4px solid #3c8c53}
+.res-card.is-wait{border-left:4px solid #d49a3a}
+.res-top,.res-bot,.cash-top,.cash-bot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.res-bot,.cash-bot{margin-top:6px;padding-top:6px;border-top:1px dashed #e6dcd0;font-size:12.5px;color:#666}
+.res-main{min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.res-time{font-size:12px;font-weight:700;color:#175a7a;background:#e7f2f7;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.res-name{font-size:14.5px;font-weight:700;color:#2b2b2b}
+.res-note{color:#777;font-size:12.5px;line-height:1.4}
+.tel-pill{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;text-decoration:none;font-size:13px;font-weight:600;color:#175a7a;background:#fff;border:1px solid #c6dce7;border-radius:999px;padding:3px 10px;flex:0 0 auto}
+.tel-pill:active{background:#e7f2f7}
+.cash-amt{font-size:14px;font-weight:700;color:#8a3b2e;white-space:nowrap;flex:0 0 auto}
+.cash-total{background:#fdf3eb;border:1.5px solid #d9a07e;border-radius:12px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:700;color:#5a2d20}
+p{margin:6px 0;line-height:1.7} b{color:#5a2d20}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;margin-top:8px}
+th,td{padding:9px 10px;border-bottom:1px solid #eee;text-align:left;font-size:14px;vertical-align:top}
+th{background:var(--brand);color:#fff;font-weight:600}
+.panel th{background:#175a7a}
+.panel.warn th{background:#a72c20}
+.note{background:#fff8ec;border:1px dashed #c9a86a;border-radius:12px;padding:12px 15px;line-height:1.75;margin:10px 0;font-size:14px}
+.meta{display:block;font-size:12px;color:#777;margin-top:3px}
+.tip{display:block;font-size:12.5px;color:#6e3f1d;background:#fdf6ec;border-left:3px solid #d49a52;padding:5px 8px;border-radius:6px;margin-top:5px}
+.transit{display:block;font-size:12.5px;color:#17475e;background:#eef6fa;border-left:3px solid #4889a8;padding:5px 8px;border-radius:6px;margin-top:5px}
+.rain{font-size:13px;color:#1f5746;background:#edf8f4;border:1px solid #bde0d4;border-radius:10px;padding:8px 12px;margin-top:10px}
+.check-list{list-style:none;padding:0;margin:8px 0}
+.check-list li{padding:7px 10px;border-bottom:1px dashed #eadfd4;display:flex;align-items:flex-start;gap:9px;font-size:14px;cursor:pointer}
+.check-list li:last-child{border-bottom:none}
+.check-list input[type=checkbox]{width:18px;height:18px;margin-top:2px;accent-color:var(--brand);flex:0 0 auto;cursor:pointer}
+.check-list li.done span{text-decoration:line-through;color:#999}
+.taxi-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+.taxi-card{border:2px solid #2b2b2b;border-radius:14px;padding:14px 16px;background:#fff;position:relative}
+.taxi-card.airport{border-color:#c44536;background:#fff7f5}
+.taxi-label{font-size:12px;font-weight:700;color:#8a3b2e;letter-spacing:.5px;margin-bottom:4px}
+.taxi-jp{font-size:24px;font-weight:800;color:#111;line-height:1.3;margin:4px 0}
+.taxi-addr{font-size:17px;font-weight:600;color:#222;line-height:1.45;margin:4px 0}
+.taxi-tel{font-size:14px;color:#555;margin-top:4px}
+.copy-btn{position:absolute;top:12px;right:12px;border:1px solid #ccc;background:#f7f2ea;color:#333;border-radius:8px;padding:4px 9px;font-size:12px;cursor:pointer}
+.copy-btn:active{background:#e5d8ca}
+.em-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+.em-box{background:#fff;border:1px solid #e7d6cd;border-radius:12px;padding:12px 14px;font-size:13.5px}
+.em-num{font-size:20px;font-weight:800;color:#a72c20;margin:4px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:8px}
+.mini-card{background:#faf6f0;border:1px solid #e9dfd2;border-radius:12px;padding:12px 14px;font-size:13.5px}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+summary h2::before{content:"▾ ";font-size:15px;color:#b27a61}
+details:not([open])>summary h2::before{content:"▸ "}
+@media (max-width:600px){
+  .wrap{padding:12px 10px 0}
+  h1{font-size:22px}
+  .day,.panel{padding:14px 12px;margin:16px 0;border-radius:14px}
+  .day h2,.panel h2{font-size:17px}
+  th,td{padding:7px 6px;font-size:13.5px}
+  th:first-child,td:first-child{width:84px!important;font-size:12.5px}
+  .taxi-jp{font-size:21px}
+  .taxi-addr{font-size:15.5px}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .nav,.toolbar,.copy-btn,.back-fab{display:none!important}
+  .day,.panel{box-shadow:none;border:1px solid #ddd;border-left:5px solid #8a3b2e;break-inside:avoid;margin:12px 0}
+}
+</style></head><body>
+<nav class="nav" aria-label="快速導覽">
+  <a href="#overview" onclick="return jumpTo('overview',event)">總覽</a>
+  <a href="#tickets" class="nav-em" onclick="return jumpTo('tickets',event)">取票</a>
+  <a href="#d1" onclick="return jumpTo('d1',event)">1/5</a>
+  <a href="#d2" onclick="return jumpTo('d2',event)">1/6</a>
+  <a href="#d3" onclick="return jumpTo('d3',event)">1/7</a>
+  <a href="#d4" onclick="return jumpTo('d4',event)">1/8</a>
+  <a href="#d5" onclick="return jumpTo('d5',event)">1/9</a>
+  <a href="#d6" onclick="return jumpTo('d6',event)">1/10</a>
+  <a href="#d7" onclick="return jumpTo('d7',event)">1/11</a>
+  <a href="#d8" onclick="return jumpTo('d8',event)">1/12</a>
+  <a href="#hakata-guide" class="nav-em" onclick="return jumpTo('hakata-guide',event)">攻略</a>
+  <a href="#cash" class="nav-em" onclick="return jumpTo('cash',event)">現金</a>
+  <a href="#taxi" class="nav-em" onclick="return jumpTo('taxi',event)">司機卡</a>
+  <a href="#emergency" class="nav-em" onclick="return jumpTo('emergency',event)">急難</a>
+</nav>
+<div class="wrap">
+<h1>福岡・由布院蜜月行程</h1>
+<div class="sub">2027/01/05（二）– 01/12（二）・2人・晚睡晚起・避排隊<br>
+住宿：<a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%BC%E3%82%B9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%974-10" rel="noopener">Mars Garden Hotel Hakata</a>（1/5–1/7）→ <a href="https://www.google.com/maps/search/?api=1&query=THE%20LIVELY%20%E7%A6%8F%E5%B2%A1%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-2-18" rel="noopener">THE LIVELY FUKUOKA HAKATA</a>（1/7–1/12）</div>
+
+<div class="toolbar">
+  <button class="btn" type="button" onclick="toggleAll(true)">全部展開</button>
+  <button class="btn" type="button" onclick="toggleAll(false)">全部收合</button>
+  <button class="btn" type="button" onclick="focusToday()">只展開今天</button>
+  <button class="btn" type="button" onclick="window.print()">列印／存PDF</button>
+</div>
+
+<div class="panel warn" id="tickets"><details open><summary style="cursor:pointer"><h2 style="display:inline">JR 取票提醒＆交通票券重點</h2></summary>
+<div class="note" style="margin-top:10px">
+  <b>1/7 由布院特急（JR九州網路預訂）取票規則：</b><br>
+  • 班次：去程 <b>ゆふ1号</b>（07:43–10:02，3號車9AB，予約番号 <b>66119</b>）／回程 <b>ゆふいんの森4号</b>（15:56–18:10，予約番号 <b>61263</b>）。<br>
+  • <b>務必提前取票：</b>建議 <b>1/5 晚間抵達博多</b> 或 <b>1/6 下午回博多</b> 先領好票，不要留到 1/7 早上 07:43 發車前才排隊！<br>
+  • <b>取票機台陷阱：</b>博多站同時有「JR九州」與「JR西日本」售票機，務必找標示<b>「JR九州 指定席券売機（綠色）」</b>或 JR九州人工窗口。<br>
+  • <b>必帶三樣東西：</b>① <b>原刷卡本人名義「IC晶片信用卡」</b>（無晶片機台無法讀，需走人工窗口）② <b>5碼予約番号（66119／61263）</b> ③ <b>預訂時填寫的電話後 4 碼</b>。
+</div>
+<div class="note">
+  <b>1/9 博多↔小倉新幹線提醒：</b><br>
+  • 博多↔小倉屬 <b>JR西日本「山陽新幹線」</b>（JR九州 Pass 不能搭）；單程約 15 分，直接於博多站新幹線售票機買自由席或用 Smart EX 購票最方便。<br>
+  • <b>市區交通省力法：</b>出發前先在 iPhone 錢包加入 <b>Suica／ICOCA</b> 並儲值，福岡地鐵、西鐵電車、太宰府直達巴士「旅人號」（刷 IC 卡單程還折 ¥20 → ¥780）全部一嗶就過。
+</div>
+</details></div>
+
+<div class="panel" id="overview"><details open><summary style="cursor:pointer"><h2 style="display:inline">行前總覽：天氣穿搭・訂位追蹤・待辦 Checklist</h2></summary>
+<div class="grid2">
+  <div class="mini-card">
+    <b>1 月上旬天氣＆穿搭建議</b><br>
+    • <b>福岡市區：</b>約 3–10°C（門司港、福岡塔靠海風強，體感更冷）。<br>
+    • <b>由布院山區：</b>約 -2–6°C（有降雪與結霜機率）。<br>
+    • <b>洋蔥式穿搭：</b>發熱衣＋針織／毛衣＋防風羽絨或大衣（日本室內與電車暖氣強，好穿脫最重要）；必帶圍巾、手套、暖暖包、防滑好走鞋。
+  </div>
+  <div class="mini-card">
+    <b>THE LIVELY 住客隱藏福利</b> <span class="tag beer">免費暢飲</span><br>
+    • 1/7–1/12 入住期間，1F「THE LIVELY BAR」每天兩時段提供住客免費生啤酒暢飲：<br>
+    &nbsp;&nbsp;① <b>17:30–18:30</b>　② <b>21:30–22:30</b><br>
+    • 剛好接上 1/7、1/8、1/10、1/11 晚上回飯店的時間，非常適合微醺收尾！
+  </div>
+</div>
+
+<h3>餐廳訂位＆緊急電話一覽（點電話可直接撥號）</h3>
+<div class="res-list">
+  <div class="res-card is-wait">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/5 20:30</span><span class="res-name">かわ屋 祇園店</span></div>
+      <span class="tag wait">秘書訂位中</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">名代雞皮串燒</span>
+      <a class="tel-pill" href="tel:0922813100">☎ 092-281-3100</a>
+    </div>
+  </div>
+  <div class="res-card is-ok">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/6 10:30</span><span class="res-name">食堂おわん</span></div>
+      <span class="tag ok">已訂位</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">出發前確認朝食／午餐場</span>
+      <a class="tel-pill" href="tel:0922920409">☎ 092-292-0409</a>
+    </div>
+  </div>
+  <div class="res-card is-ok">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/6 17:00</span><span class="res-name">博多もつ鍋前田屋 博多店</span></div>
+      <span class="tag ok">已訂位</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">2名、禁煙、僅訂座位</span>
+      <a class="tel-pill" href="tel:0924828558">☎ 092-482-8558</a>
+    </div>
+  </div>
+  <div class="res-card is-wait">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/7 10:30</span><span class="res-name">由布まぶし心 駅前支店</span></div>
+      <span class="tag wait">秘書訂位中</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">只收現金；未訂到則現場排第一輪</span>
+      <a class="tel-pill" href="tel:0977845825">☎ 0977-84-5825</a>
+    </div>
+  </div>
+  <div class="res-card is-wait">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/7 19:00</span><span class="res-name">すきやき・しゃぶしゃぶ にしやま</span></div>
+      <span class="tag wait">秘書訂位中</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">換飯店撞尖峰，建議優先訂 19:30</span>
+      <a class="tel-pill" href="tel:0922919121">☎ 092-291-9121</a>
+    </div>
+  </div>
+  <div class="res-card is-ok">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/8 19:30</span><span class="res-name">肉の山翔（大名）</span></div>
+      <span class="tag ok">已訂位</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">吧檯禁煙席</span>
+      <a class="tel-pill" href="tel:0924011029">☎ 092-401-1029</a>
+    </div>
+  </div>
+  <div class="res-card is-ok">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/10 15:00</span><span class="res-name">博多水炊き専門 橙</span></div>
+      <span class="tag ok">已訂位</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">出發前再核對週日確認信日期</span>
+      <a class="tel-pill" href="tel:0927260012">☎ 092-726-0012</a>
+    </div>
+  </div>
+  <div class="res-card is-wait">
+    <div class="res-top">
+      <div class="res-main"><span class="res-time">1/11 19:30</span><span class="res-name">水たき長野</span></div>
+      <span class="tag wait">秘書訂位中</span>
+    </div>
+    <div class="res-bot">
+      <span class="res-note">確認成人の日營業（與 1/10 連兩天水炊鍋）</span>
+      <a class="tel-pill" href="tel:0922812200">☎ 092-281-2200</a>
+    </div>
+  </div>
+</div>
+
+<h3>行前待辦＆打包 Checklist（點選自動存手機瀏覽器）</h3>
+<ul class="check-list" id="checklist">
+  <li data-id="vjw"><input type="checkbox"><span>完成 Visit Japan Web 登錄，並將入境＋海關 QR code 截圖存相簿</span></li>
+  <li data-id="ic"><input type="checkbox"><span>手機 Apple Pay／錢包加入 Suica 或 ICOCA 並先儲值 ¥3,000–5,000／人</span></li>
+  <li data-id="jr"><input type="checkbox"><span>帶妥原刷卡「IC晶片信用卡」與電話後4碼，預計 1/5 晚或 1/6 下午領 JR 車票（66119／61263）</span></li>
+  <li data-id="owan"><input type="checkbox"><span>核對 1/6 食堂おわん 10:30 預約信（確認是朝食最後梯次或午餐場）</span></li>
+  <li data-id="bag"><input type="checkbox"><span>確認 1/7 換飯店行李方案（Mars Garden 免費寄放再回頭領，或直接由飯店寄送／早起先送去 THE LIVELY）</span></li>
+  <li data-id="teamlab"><input type="checkbox"><span>出發前決定 1/10 傍晚去「福岡塔」或「teamLab 福岡城跡」（週日需搶事前日時指定票）</span></li>
+  <li data-id="nagano"><input type="checkbox"><span>確認 1/10「橙」週日確認信日期、1/11「水たき長野」成人の日是否營業（或換其他餐廳）</span></li>
+  <li data-id="cash"><input type="checkbox"><span>備妥足夠日幣現鈔（純現金店＋福引＋小吃，2人建議至少 ¥35,000–50,000）</span></li>
+  <li data-id="checkin"><input type="checkbox"><span>1/12 返程裝箱提醒：治一郎布丁、島本明太子抹醬／條狀與保冷劑<b>全部放託運行李</b></span></li>
+</ul>
+<div style="text-align:right"><button class="btn" type="button" onclick="resetChecks()" style="font-size:12px;padding:4px 10px">重設勾選</button></div>
+</details></div>
+
+<div class="day" id="d1" data-date="2027-01-05"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/5（二）抵達福岡</h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>15:25–18:55</b></td><td>虎航 IT270 高雄→福岡（建議 13:00 前抵高雄小港機場完成報到）</td></tr>
+<tr><td><b>18:55–19:40</b></td><td>入境、領行李後直奔飯店<span class="transit">交通＆省力建議：至國際線航廈 1F 計程車乘車處（A／C 乘車場，<a href="https://www.fukuoka-airport.jp/tw/access/taxi.html" rel="noopener">官網位置圖</a>）直接搭計程車到 Mars Garden（約 12–15 分、¥1,500–2,000）；搭地鐵須先坐免費接駁車去國內線再轉地鐵，拉行李不划算。<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
+<tr><td><b>19:40–20:10</b></td><td>抵達<a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%BC%E3%82%B9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%974-10" rel="noopener">Mars Garden Hotel Hakata</a>辦理入住、放行李<span class="meta">就在博多站筑紫口步行1分｜TEL 092-434-1311（順手確認 1/7 退房當日行李免費寄放細節；體力夠可順便走 2 分去 JR九州綠色售票機先領 1/7 車票）</span></td></tr>
+<tr><td><b>20:10–20:30</b></td><td>前往<a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%8F%E5%B1%8B%20%E7%A5%87%E5%9C%92%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E7%A5%87%E5%9C%92%E7%94%BA2-8" rel="noopener">かわ屋祇園</a><span class="transit">交通：從飯店步行約 12–15 分；若下飛機太累或下雨，搭地下鐵七隈線從「博多站」1 站到「櫛田神社前站」步行 1 分，或搭計程車 5 分（起跳價約 ¥600–800）。</span></td></tr>
+<tr><td><b>20:30–22:00</b></td><td>晚餐：博多かわ屋 祇園店 <span class="tag wait">秘書電話訂位中</span><span class="meta">營業 17:00–24:00（部分日子至 01:00）｜無休｜TEL 092-281-3100</span><span class="tip">必點＆技巧：名代「とりかわ（雞皮串）」一次點 5–10 串起跳（烤 6 天超涮嘴不膩）、しぎ焼き（半熟雞柳芥末醬油）、豚バラ（豬五花），最後店家會附一碗熱雞湯超暖胃。</span></td></tr>
+<tr><td><b>22:00–22:20</b></td><td>散步回飯店休息（順路便利商店買隔天水、飲品或小零食）</td></tr>
+</table>
+<details style="margin:12px 0">
+<summary style="cursor:pointer;color:#175a7a">國際線計程車乘車處地圖（點開／收合）</summary>
+<img src="data:image/png;base64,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" alt="福岡機場國際線計程車乘車處位置圖" style="width:100%;border-radius:8px;margin-top:8px">
+<div style="font-size:13px;color:#666;margin-top:4px">出航廈後往左走是一般計程車站；右側是預約計程車站與身障者下車處。圖源：福岡機場官網</div>
+</details></details></div>
+
+<div class="day" id="d2" data-date="2027-01-06"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/6（三）太宰府</h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>10:30–11:30</b></td><td>早餐：<a href="https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E5%A0%82%E3%81%8A%E3%82%8F%E3%82%93%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%86%B7%E6%B3%89%E7%94%BA9-20" rel="noopener">食堂おわん</a>土鍋飯朝食 <span class="tag ok">已訂位</span><span class="meta">朝食 07:30–10:00（L.O. 09:30）／昼食 11:00–14:00｜不定休｜TEL 092-292-0409（出發前請再核對 10:30 預約信梯次）</span><span class="transit">交通：從 Mars Garden 步行約 12 分，或搭地下鐵七隈線「博多→櫛田神社前」1 站後步行 3 分（或搭計程車 5 分）。</span><span class="tip">必點＆技巧：招牌現煮土鍋白飯搭配炙燒明太子、小缽與豚汁／味噌湯，白飯超香可慢慢細嚼。</span></td></tr>
+<tr><td><b>11:30–12:20</b></td><td>移動至太宰府<span class="transit">交通＆省力建議（二選一）：<br>① <b>最省事直達：</b>至「博多バスターミナル（博多巴士總站）」<b>1F 11號乘車處</b>搭太宰府直達巴士「旅人號」（約 40 分、免轉車；大人 ¥800，刷 Suica／ICOCA 折 ¥20 → <b>¥780</b>，免預約先到先上，建議提早 10 分排隊）。<br>② <b>不塞車備案：</b>地下鐵至天神站→步行至西鐵福岡（天神）站搭西鐵電車至「西鉄二日市」轉太宰府線（約 40–45 分）。</span></td></tr>
+<tr><td><b>12:20–15:10</b></td><td>太宰府＋表參道慢慢逛 — 地標：<a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%95%E3%81%AE%E5%AE%B6%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82%E5%AE%B0%E5%BA%9C2-7-24" rel="noopener">かさの家梅枝餅</a> <span class="tag cash">現金</span>、<a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E5%B1%B1%20%E5%A4%AA%E5%AE%B0%E5%BA%9C%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82%E5%AE%B0%E5%BA%9C2-7-12" rel="noopener">天山布丁</a>、<a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%20%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE%E8%A1%A8%E5%8F%82%E9%81%93%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82%E5%AE%B0%E5%BA%9C3-2-43" rel="noopener">星巴克太宰府天滿宮表參道店</a>（隈研吾木構）、<a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82%E5%AE%B0%E5%BA%9C4-7-1" rel="noopener">太宰府天滿宮</a><span class="meta">天滿宮開門 06:30–18:30｜かさの家 09:00–18:00｜星巴克 08:00–20:00</span><span class="tip">必點＆技巧：かさの家現烤梅枝餅趁熱吃外酥內Q（另可買天山「鬼瓦最中」配冬季限定甘王草莓）；天滿宮本殿整修期間限定的「假殿（屋頂森林）」也是拍照亮點！</span></td></tr>
+<tr><td><b>15:10–16:00</b></td><td>返回博多，<b>順路領取 1/7 JR九州車票（66119／61263）</b>＋先買隔天火車早餐麵包：<a href="https://www.google.com/maps/search/?api=1&query=The%20Full%20Full%20Hakata%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E7%A5%87%E5%9C%92%E7%94%BA9-3" rel="noopener">The Full Full Hakata</a>或<a href="https://www.google.com/maps/search/?api=1&query=dacomecca%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%89%8D4-14-1" rel="noopener">Dacomecca</a><span class="meta">The Full Full Hakata 10:00–19:00（週二休）｜Dacomecca 07:00–19:00（不定休、售完提早收，離博多站步行3分）</span><span class="transit">交通：太宰府站前搭「旅人號」直達回博多巴士總站（約 40 分）；若 1/5 還沒領 JR 車票，趁現在在博多站 JR九州綠色售票機一次領齊！<a href="#tickets" class="jump-inline" onclick="return jumpTo('tickets',event)">→看取票步驟</a></span><span class="tip">必點＆技巧：Full Full 招牌是現烤「明太法國麵包」（可請店員切塊方便火車上吃）；若 Dacomecca 下午賣完，隔天 07:00 開門或站內「三日月屋」可頌可補位。</span></td></tr>
+<tr><td><b>16:00–17:00</b></td><td>回 Mars Garden 放戰利品、稍作休息</td></tr>
+<tr><td><b>17:00–18:30</b></td><td>晚餐：<a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%82%E3%81%A4%E9%8D%8B%E5%89%8D%E7%94%B0%E5%B1%8B%20%E5%8D%9A%E5%A4%9A%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%89%8D3-26-5" rel="noopener">前田屋博多店</a>牛腸鍋（2名、禁煙、僅訂座位） <span class="tag ok">已訂位</span><span class="meta">營業 11:00–14:30／17:00–24:00｜不定休｜TEL 092-482-8558</span><span class="transit">交通：從 Mars Garden 穿越博多站往博多口步行約 8–10 分（下雨直接搭計程車起跳價 5 分）。</span><span class="tip">必點＆技巧：招牌「和牛もつ鍋（味噌味）」最經典，必加點「ちゃんぽん麺（強棒麵）」或「雜炊」收尾；單點「ごまさば（胡麻鯖魚）」與「明太子」配酒一流。</span></td></tr>
+<tr><td><b>18:30–22:00</b></td><td>飯後博多站周邊散步＋點心 — <a href="https://www.google.com/maps/search/?api=1&query=Imonne%20Hakata%20%E5%8D%9A%E5%A4%9A%E3%83%9E%E3%83%AB%E3%82%A41F%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%979-1" rel="noopener">Imonne Hakata</a>麻糬冰分食、<a href="https://www.google.com/maps/search/?api=1&query=%E6%B2%BB%E4%B8%80%E9%83%8E%20%E5%8D%9A%E5%A4%9A%E9%98%AA%E6%80%A5" rel="noopener">治一郎</a>布丁；隔天 07:43 早班車，22:00 前回飯店整理換宿行李 <a href="#hakata-guide" class="jump-btn" onclick="return jumpTo('hakata-guide',event)">↓ 博多車站攻略</a><span class="meta">Imonne Hakata（博多丸井1F）10:00–21:00｜治一郎（博多阪急B1F）10:00–20:00</span></td></tr>
+</table>
+<div class="rain"><b>大雨／寒流備案：</b>太宰府若遇大雨，可先逛表參道屋簷商店並轉進「九州國立博物館（室內超大、從天滿宮有室內電扶梯直通，營業 09:30–17:00）」，或提早回博多站逛 KITTE／AMU／博多阪急。</div>
+</details></div>
+
+<div class="day" id="d3" data-date="2027-01-07"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/7（四）由布院＋換飯店</h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>07:00–07:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%BC%E3%82%B9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%974-10" rel="noopener">Mars Garden Hotel Hakata</a>退房、行李寄放，輕裝步行至博多站<span class="transit">交通＆行李省力建議：從飯店步行 1–2 分即進博多站筑紫口。行李寄 Mars Garden 櫃檯最省錢（晚上 18:10 下車回頭拿）；若想晚上完全不折返，可前一晚確認飯店有無當日行李配送服務，或 07:00 直接請計程車順送行李去 THE LIVELY 寄放再回博多站（多花約 ¥1,500、晚間省 20 分鐘）。</span></td></tr>
+<tr><td><b>07:43–10:02</b></td><td>特急 <b>ゆふ1号</b> 博多→由布院（指定席 3 號車 9AB，預訂 <b>66119</b>）<span class="tip">車上攻略：帶前一天買好的麵包＋站內買熱咖啡當早餐，車程約 2 小時 19 分；進山氣溫會驟降，下車前記得先把圍巾、手套穿戴好。</span></td></tr>
+<tr><td><b>10:02–10:30</b></td><td>出由布院站直走 1 分鐘到<a href="https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E3%81%BE%E3%81%B6%E3%81%97%E5%BF%83%20%E7%94%B1%E5%B8%83%E9%99%A2%E9%A7%85%E5%89%8D%E6%94%AF%E5%BA%97%20%E5%A4%A7%E5%88%86%E7%9C%8C%E7%94%B1%E5%B8%83%E5%B8%82%E6%B9%AF%E5%B8%83%E9%99%A2%E7%94%BA%E5%B7%9D%E5%8C%975-3" rel="noopener">由布まぶし心 駅前支店</a>（2F）排隊等 10:30 開門第一輪（秘書若已訂到位則先在站前拍由布岳）</td></tr>
+<tr><td><b>10:30–11:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E3%81%BE%E3%81%B6%E3%81%97%E5%BF%83%20%E7%94%B1%E5%B8%83%E9%99%A2%E9%A7%85%E5%89%8D%E6%94%AF%E5%BA%97%20%E5%A4%A7%E5%88%86%E7%9C%8C%E7%94%B1%E5%B8%83%E5%B8%82%E6%B9%AF%E5%B8%83%E9%99%A2%E7%94%BA%E5%B7%9D%E5%8C%975-3" rel="noopener">由布まぶし心 駅前支店</a>豐後牛釜飯午餐 <span class="tag wait">秘書電話訂位中</span> <span class="tag cash">只收現金</span><span class="meta">營業 10:30–20:30（L.O. 19:30）｜不定休｜TEL 0977-84-5825</span><span class="tip">必點＆技巧：2 人推薦點「豐後牛まぶし」＋「鰻魚或地雞まぶし」交換分食！標準三吃：①原味吃炭香 ②加柚子胡椒／醃菜／特製醬 ③淋高湯變茶泡飯，鍋巴最香！</span></td></tr>
+<tr><td><b>11:30–15:20</b></td><td>站前→<a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E3%81%AE%E5%9D%AA%E8%A1%97%E9%81%93%20%E5%A4%A7%E5%88%86%E7%9C%8C%E7%94%B1%E5%B8%83%E5%B8%82%E6%B9%AF%E5%B8%83%E9%99%A2%E7%94%BA%E5%B7%9D%E4%B8%8A" rel="noopener">湯之坪街道</a>→<a href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E5%B8%83%E9%99%A2%E3%83%95%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8%20%E7%94%B1%E5%B8%83%E5%B8%82%E6%B9%AF%E5%B8%83%E9%99%A2%E7%94%BA%E5%B7%9D%E4%B8%8A" rel="noopener">花卉村</a>／<a href="https://www.google.com/maps/search/?api=1&query=%E3%81%B5%E3%81%8F%E3%82%8D%E3%81%86%E3%81%AE%E6%A3%AE%20%E6%B9%AF%E5%B8%83%E9%99%A2%E3%83%95%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8" rel="noopener">貓頭鷹之森</a>→<a href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%B1%97%E6%B9%96%20%E5%A4%A7%E5%88%86%E7%9C%8C%E7%94%B1%E5%B8%83%E5%B8%82%E6%B9%AF%E5%B8%83%E9%99%A2%E7%94%BA%E5%B7%9D%E4%B8%8A" rel="noopener">金鱗湖</a>（終點）→沿街道折返車站，伴手禮回程再買；<a href="https://www.google.com/maps/search/?api=1&query=cucuchi%20%E6%B9%AF%E5%B8%83%E9%99%A2%20%E7%94%B1%E5%B8%83%E5%B8%82%E6%B9%AF%E5%B8%83%E9%99%A2%E7%94%BA%E5%B7%9D%E4%B8%8A" rel="noopener">cucuchi</a>銅鑼燒點心 <a href="#yufuin-guide" class="jump-btn" onclick="return jumpTo('yufuin-guide',event)">↓ 由布院＋貸切溫泉攻略</a><span class="transit">步行距離提醒：由布院站走到金鱗湖單程約 1.6 公里（邊走邊逛 40–60 分）；若下午逛累或太冷，可於金鱗湖旁直接泡 1 小時免預約日歸貸切溫泉，或叫計程車回車站（約 5–7 分、¥800–1,000）。</span></td></tr>
+<tr><td><b>15:20–15:56</b></td><td>步行回由布院站，買伴手禮、拍照等車（車站 1 號月台還有付費足湯可泡）</td></tr>
+<tr><td><b>15:56–18:10</b></td><td>觀光特急 <b>ゆふいんの森4号</b> 由布院→博多（預訂 <b>61263</b>）<span class="tip">車上亮點：全木質歐風車廂，餐車吧檯有賣由布院限定布丁、地啤酒與紀念乘車證章，上車後可去餐車車廂逛逛拍照。</span></td></tr>
+<tr><td><b>18:10–19:00</b></td><td>回 Mars Garden 取行李，搭計程車換宿至<a href="https://www.google.com/maps/search/?api=1&query=THE%20LIVELY%20FUKUOKA%20HAKATA%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-2-18" rel="noopener">THE LIVELY FUKUOKA HAKATA</a><span class="transit">交通＆省力建議：18:10 撞下班尖峰，從 Mars Garden 取行李後直接搭計程車至 THE LIVELY（約 10–15 分、¥1,000–1,300）寄放或直接 Check-in；建議秘書把「にしやま」訂在 <b>19:30</b> 較從容。<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
+<tr><td><b>19:00–21:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%8D%E3%82%84%E3%81%8D%E3%83%BB%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%20%E3%81%AB%E3%81%97%E3%82%84%E3%81%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B23-7-4" rel="noopener">すきやき・しゃぶしゃぶ にしやま</a>壽喜燒晚餐（若改訂 19:30 則 19:30–21:30） <span class="tag wait">秘書電話訂位中</span><span class="meta">營業 17:00–23:00｜週日公休｜TEL 092-291-9121</span><span class="transit">交通：從 THE LIVELY 步行約 5 分鐘即達中洲 3 丁目，超近！</span><span class="tip">必點＆技巧：佐賀牛／伊萬里牛特選壽喜燒，全程專人桌邊代煮，沾濃郁蛋液入口即化，最後烏龍麵吸飽甜鹹醬汁必吃。</span></td></tr>
+<tr><td><b>21:00–22:30</b></td><td>回 THE LIVELY 正式 check-in，順便到 1F「THE LIVELY BAR」享<b>住客限定免費啤酒</b> <span class="tag beer">21:30–22:30 Free Beer</span><span class="meta">THE LIVELY 現地 TEL 092-262-2009｜就在中洲川端站步行1分</span></td></tr>
+</table>
+<div class="rain"><b>雨雪／極寒備案：</b>由布院若下大雨或大雪，縮短室外步行改搭計程車往返金鱗湖，把時間挪給室內景點：金鱗湖旁「COMICO ART MUSEUM YUFUIN（隈研吾建築美術館，建議預約）」＋「御宿 ぬるかわ温泉」日歸私人風呂暖身，或坐進湯之坪特色咖啡廳（如 Nicolai Bergmann／Cafe La Ruche）。</div>
+</details></div>
+
+<div class="day" id="d4" data-date="2027-01-08"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/8（五）<a href="https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA1-41" rel="noopener">櫛田神社</a>・<a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E6%97%A5%E6%81%B5%E6%AF%94%E9%A0%88%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E6%9D%B1%E5%85%AC%E5%9C%927-1" rel="noopener">十日惠比須節</a></h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>10:30–11:00</b></td><td>飯店出發至<a href="https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E5%A0%82%E5%85%89%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%98%A5%E5%90%891-7-11%20%E6%9F%B3%E6%A9%8B%E9%80%A3%E5%90%88%E5%B8%82%E5%A0%B4" rel="noopener">食堂光</a>登記位置<span class="transit">交通＆省力建議：從 THE LIVELY 步行至「櫛田神社前站」搭地下鐵七隈線 2 站到「渡辺通站」（出口 2），步行約 6 分；若下雨或懶得轉車，從飯店直接叫計程車 6 分（約 ¥800–1,000）直達柳橋連合市場。</span></td></tr>
+<tr><td><b>11:00–12:30</b></td><td>等候時逛<a href="https://www.google.com/maps/search/?api=1&query=%E6%9F%B3%E6%A9%8B%E9%80%A3%E5%90%88%E5%B8%82%E5%A0%B4%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%98%A5%E5%90%891-5-1" rel="noopener">柳橋連合市場</a>，叫號後吃海鮮丼特上 ¥2,000 <span class="tag cash">現金／PayPay</span>；備案：<a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%BC%E3%83%95%E3%83%BC%E3%83%89%20%E3%81%86%E3%81%8A%E7%94%B0%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E4%B8%AD%E6%B4%B24-17" rel="noopener">博多シーフード うお田</a>明太いくら玉子焼き丼 ¥2,950（可訂位、無休、離飯店步行約 3 分）<span class="meta">食堂光：午餐 10:00–14:00（L.O. 13:30）｜週三、週日、國定假日公休｜門口手寫候位名單（內用另收10%服務費）</span><span class="tip">必點＆技巧：食堂光 11:00 到若候位過長或特上海鮮丼已售完，建議果斷轉戰備案「うお田」（厚玉子燒＋明太子＋鮭魚卵超好拍且免等）。市場內「高松の蒲鉾」現炸魚板可順買邊吃。</span></td></tr>
+<tr><td><b>12:30–13:30</b></td><td>移動至<a href="https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA1-41" rel="noopener">櫛田神社</a>參拜（看常設巨大飾山笠、喝靈泉鶴之井戶）<span class="meta">境內自由參拜 04:00–22:00｜社務所 09:00–17:00</span><span class="transit">交通：從柳橋連合市場步行至「渡辺通站」搭七隈線 2 站到「櫛田神社前站」步行 2 分（或直接叫計程車 6 分、約 ¥800）。</span></td></tr>
+<tr><td><b>13:30–16:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E6%97%A5%E6%81%B5%E6%AF%94%E9%A0%88%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E6%9D%B1%E5%85%AC%E5%9C%927-1" rel="noopener">十日惠比須神社</a>十日惠比須節 <span class="tag cash">福引現金 ¥3,000／次</span><span class="meta">1/8 為「初えびす」，福引 10:00–23:00（不必趕 16:00；空籤無、必中福笹與張子縁起物）</span><span class="transit">交通＆省力建議：從櫛田神社步行 5 分至「中洲川端站」搭地下鐵箱崎線（貝塚方向）2 站到「千代県庁口站」（4號出口步行 5 分）；或直接從櫛田神社搭計程車約 8 分（¥1,000 左右）最省腳力！</span></td></tr>
+<tr><td><b>16:00–19:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E%E5%9C%B0%E4%B8%8B%E8%A1%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E" rel="noopener">天神地下街</a>逛街、咖啡休息 <a href="#tenjin-guide" class="jump-btn" onclick="return jumpTo('tenjin-guide',event)">↓ 天神・大名攻略</a><span class="meta">天神地下街商店 10:00–20:00（餐飲至 21:00）</span><span class="transit">交通：從「千代県庁口站」搭箱崎線至「中洲川端站」轉空港線 1 站即達「天神站」（共約 12 分，全程直通地下街吹暖氣）。</span></td></tr>
+<tr><td><b>19:00–19:30</b></td><td>步行至大名<a href="https://www.google.com/maps/search/?api=1&query=%E8%82%89%E3%81%AE%E5%B1%B1%E7%BF%94%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1-1-17" rel="noopener">肉の山翔</a>（從天神地下街西側出口往國體道路步行約 8–10 分）</td></tr>
+<tr><td><b>19:30–21:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E8%82%89%E3%81%AE%E5%B1%B1%E7%BF%94%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D1-1-17" rel="noopener">肉の山翔</a>燒肉晚餐，吧檯禁煙席 <span class="tag ok">已訂位</span><span class="meta">美和ビル2F｜TEL 092-401-1029</span><span class="tip">必點＆技巧：主打嚴選九州黑毛和牛與厚切牛舌，吧檯席很有約會氛圍，推薦點「特上牛舌（タン）」、「和牛赤身／稀少部位拼盤」配冷麵收尾。</span></td></tr>
+<tr><td><b>21:30–22:30</b></td><td>回 THE LIVELY 休息＋1F 酒吧喝一杯 <span class="tag beer">21:30–22:30 Free Beer</span><span class="transit">交通：從大名搭計程車回 THE LIVELY 約 6 分（¥800–1,000），或步行至天神站搭空港線 1 站至中洲川端站。</span></td></tr>
+</table></details></div>
+
+<div class="day" id="d5" data-date="2027-01-09"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/9（六）<a href="https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E8%A5%BF%E6%B5%B7%E5%B2%B81-5-31" rel="noopener">門司港</a>＋AMU博多</h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>09:00–09:20</b></td><td>THE LIVELY 出發前往博多站新幹線月台<span class="transit">交通：步行 1 分到「中洲川端站」搭地下鐵空港線 2 站（3 分）到「博多站」，走筑紫口側往新幹線剪票口買博多↔小倉自由席（屬 JR西日本山陽新幹線，JR九州 Pass 不可用）。</span></td></tr>
+<tr><td><b>09:36–09:51</b></td><td>新幹線 <b>のぞみ18号</b> 博多→<a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%E6%B5%85%E9%87%8E1-1-1" rel="noopener">小倉</a>（備選 09:49–10:06 こだま948号）</td></tr>
+<tr><td><b>10:00–10:13</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%BA%E6%B5%85%E9%87%8E1-1-1" rel="noopener">小倉</a>出新幹線轉乘口轉 JR 鹿兒島本線普通車→<a href="https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E8%A5%BF%E6%B5%B7%E5%B2%B81-5-31" rel="noopener">門司港</a>（刷 IC 卡進在來線即可；備選約 10:15–10:28）</td></tr>
+<tr><td><b>10:13–10:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E8%A5%BF%E6%B5%B7%E5%B2%B81-5-31" rel="noopener">門司港駅</a>復古車站拍照，步行 3 分至<a href="https://www.google.com/maps/search/?api=1&query=%E4%BC%BD%E5%93%A9%E6%9C%AC%E8%88%97%20%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E6%B8%AF%E7%94%BA9-2" rel="noopener">伽哩本舗</a>（阿波屋ビル2F）</td></tr>
+<tr><td><b>10:30–11:00</b></td><td>於<a href="https://www.google.com/maps/search/?api=1&query=%E4%BC%BD%E5%93%A9%E6%9C%AC%E8%88%97%20%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E6%B8%AF%E7%94%BA9-2" rel="noopener">伽哩本舗</a>門口排隊候位等 11:00 開門（原則不可預約，連假建議提前排；周邊港邊拍照，海風大注意保暖）</td></tr>
+<tr><td><b>11:00–12:00</b></td><td>燒咖哩午餐（備案：<a href="https://www.google.com/maps/search/?api=1&query=BEAR%20FRUITS%20%E3%83%99%E3%82%A2%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E8%A5%BF%E6%B5%B7%E5%B2%B81-4-7" rel="noopener">BEAR FRUITS</a>、<a href="https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E8%8C%B6%E5%AF%AE%E5%88%A5%E9%A4%A8%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E6%B8%AF%E7%94%BA7-8" rel="noopener">門司港茶寮別館</a>）<span class="meta">伽哩本舗：11:00–20:00（L.O. 19:30）｜不定休｜TEL 093-331-8839</span><span class="tip">必點＆技巧：招牌「昔の焼きカレー」或海鮮燒咖哩（約 ¥1,600），裡面藏著一顆半熟蛋配濃郁起司超燙口；2F 靠窗座位可直接看關門海峽！</span></td></tr>
+<tr><td><b>12:10–12:55</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%96%80%E5%8F%B8%E7%A8%8E%E9%96%A2%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E6%9D%B1%E6%B8%AF%E7%94%BA1-24" rel="noopener">舊門司稅關</a>（免費入場，內有水果聖代咖啡店）＋<a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E5%B3%A1%E3%83%97%E3%83%A9%E3%82%B6%20%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E6%B8%AF%E7%94%BA5-1" rel="noopener">海峽廣場</a>散步、買香蕉主題伴手禮<span class="meta">舊門司稅關 09:00–17:00｜海峽廣場 10:00–20:00</span></td></tr>
+<tr><td><b>13:00–13:20</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%82%E3%81%98%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E6%B8%AF%E7%94%BA" rel="noopener">ブルーウィングもじ</a>（戀人聖地跳橋）開啟（13:00 升起、13:20 完全閉合後開放通行，傳說第一對牽手走過的情侶會永遠幸福）</td></tr>
+<tr><td><b>13:20–13:40</b></td><td>走過跳橋、慢步回<a href="https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E8%A5%BF%E6%B5%B7%E5%B2%B81-5-31" rel="noopener">門司港駅</a></td></tr>
+<tr><td><b>13:43–13:57</b></td><td>普通車／區間快速 <a href="https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E9%96%80%E5%8F%B8%E5%8C%BA%E8%A5%BF%E6%B5%B7%E5%B2%B81-5-31" rel="noopener">門司港</a>→<a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%E6%B5%85%E9%87%8E1-1-1" rel="noopener">小倉</a>（時刻以出發前 JR 時刻表為準）</td></tr>
+<tr><td><b>14:14–14:30</b></td><td>新幹線 <b>のぞみ21号</b> <a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%BA%E6%B5%85%E9%87%8E1-1-1" rel="noopener">小倉</a>→博多（約 15 分，現場視班次彈性搭乘）</td></tr>
+<tr><td><b>14:30–19:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=AMU%20PLAZA%20%E5%8D%9A%E5%A4%9A%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A3" rel="noopener">AMU PLAZA 博多</a>逛街 <a href="#hakata-guide" class="jump-btn" onclick="return jumpTo('hakata-guide',event)">↓ 博多車站攻略</a><span class="meta">AMU 商店 10:00–20:00｜連假週六抵達後請<b>先直奔 8F 確認 Nintendo FUKUOKA 是否需領入場整理券</b></span></td></tr>
+<tr><td><b>19:00–19:10</b></td><td>AMU 9F–10F「くうてん」登記晚餐候位（連假週六熱門店可能等 30–45 分，先登記再去逛）</td></tr>
+<tr><td><b>19:30–21:00</b></td><td>晚餐現場挑：<a href="https://www.google.com/maps/search/?api=1&query=%E3%82%81%E3%82%93%E3%81%9F%E3%81%84%E6%96%99%E7%90%86%20%E5%8D%9A%E5%A4%9A%E6%A4%92%E6%88%BF%E5%BA%B5%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A39F" rel="noopener">椒房庵</a>明太子／<a href="https://www.google.com/maps/search/?api=1&query=%E4%BA%BA%E5%BD%A2%E7%94%BA%E4%BB%8A%E5%8D%8A%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A3%E5%BA%97%209F" rel="noopener">人形町今半</a>壽喜燒／<a href="https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E5%89%B2%E7%83%B9%20%E3%82%84%E3%81%BE%E4%B8%AD%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A39F" rel="noopener">鮨割烹やま中</a><span class="meta">くうてん餐廳多營業至 22:00（L.O. 21:00–21:30）</span><span class="tip">必點＆技巧：椒房庵推「あごだしめんたいこ御膳」（整條明太子＋羽釜白飯）；想換口味「やま中」博多壽司名店水準極高。吃完搭地鐵空港線 2 站回中洲川端站，若 21:30–22:30 到飯店還趕得上免費啤酒！</span></td></tr>
+</table>
+<p>備選：改於<a href="https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E5%B0%8F%E5%80%89%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%E5%AE%A4%E7%94%BA3-2" rel="noopener">西小倉站</a>下車步行 10 分至<a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E5%9F%8E%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%BA%E5%9F%8E%E5%86%852-1" rel="noopener">小倉城</a>（09:00–19:00、天守閣門票 ¥500，再回<a href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E9%A7%85%20%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%E6%B5%85%E9%87%8E1-1-1" rel="noopener">小倉站</a>搭約 15:30 新幹線返博多）。</p>
+<div class="rain"><b>大雨／強風備案：</b>門司港靠海若風雨太大，吃完燒咖哩可直接搭車回小倉逛有屋頂的「魚町銀天街＋旦過市場」或直接提早回博多站全室內逛 AMU／KITTE／博多阪急。</div>
+</details></div>
+
+<div class="day" id="d6" data-date="2027-01-10"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/10（日）SOLARIA・橙・<a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E6%97%A9%E8%89%AF%E5%8C%BA%E7%99%BE%E9%81%93%E6%B5%9C2-3-26" rel="noopener">福岡塔</a></h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>10:00–11:00</b></td><td>輕食早餐：<a href="https://www.google.com/maps/search/?api=1&query=Pain%20Stock%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E4%B8%AD%E6%B4%B2" rel="noopener">Pain Stock 天神店</a>或<a href="https://www.google.com/maps/search/?api=1&query=The%20Full%20Full%20Hakata%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E7%A5%87%E5%9C%92%E7%94%BA9-3" rel="noopener">The Full Full Hakata</a>麵包配咖啡<span class="meta">Pain Stock 天神店 08:00–19:00（週一、第1／3週二休，週日 10:00 常排 30–40 分）｜Full Full 10:00–19:00（週二休）</span><span class="transit">交通：從 THE LIVELY 過福博であい橋步行到 Pain Stock 只要 4–5 分；若排太長可改走 7 分去 Full Full 或附近「STOCK」咖啡外帶。</span><span class="tip">必點＆技巧：Pain Stock 必搶「明太子法國麵包（排結帳櫃檯點）」、可可堅果麵包與生吐司。</span></td></tr>
+<tr><td><b>11:00–14:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%82%BD%E3%83%A9%E3%83%AA%E3%82%A2%E3%83%97%E3%83%A9%E3%82%B6%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E2-2-43" rel="noopener">SOLARIA PLAZA</a>逛街；先去天神地下街<a href="https://www.google.com/maps/search/?api=1&query=%E8%8A%8B%E5%B1%8B%E9%87%91%E6%AC%A1%E9%83%8E%20%E5%A4%A9%E7%A5%9E%E5%9C%B0%E4%B8%8B%E8%A1%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E" rel="noopener">芋屋金次郎</a>買現炸地瓜條（東11番街近天神南站，下午可能賣完，早上先買） <a href="#tenjin-guide" class="jump-btn" onclick="return jumpTo('tenjin-guide',event)">↓ 天神・大名攻略</a><span class="meta">芋屋金次郎 10:00–20:00（無休）｜SOLARIA PLAZA 10:00–20:00（週六日）／10:30–20:30（平日）</span><span class="transit">交通：從 Pain Stock 步行約 8–10 分即抵天神地下街與 SOLARIA。</span><span class="tip">必買：芋屋金次郎「揚げたて芋けんぴ（現炸溫熱地瓜條）」＋橄欖油版袋裝，超涮嘴！</span></td></tr>
+<tr><td><b>14:30–15:00</b></td><td>移動至餐廳<a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E6%B0%B4%E7%82%8A%E3%81%8D%E5%B0%82%E9%96%80%20%E6%A9%99%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E6%89%8B%E9%96%801-8-14" rel="noopener">博多水炊き専門 橙</a><span class="transit">交通：從「天神站」搭地下鐵空港線 2 站到「大濠公園站」（4 號出口步行 3 分），全程約 10 分鐘。</span></td></tr>
+<tr><td><b>15:00–16:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E6%B0%B4%E7%82%8A%E3%81%8D%E5%B0%82%E9%96%80%20%E6%A9%99%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E6%89%8B%E9%96%801-8-14" rel="noopener">博多水炊き専門 橙</a>水炊鍋午餐（平常週日定休、三連休偶調班營業，出發前請再核對確認信日期） <span class="tag ok">已訂位</span><span class="meta">營業 12:00–22:00（L.O. 21:30）｜TEL 092-726-0012</span><span class="tip">必點＆技巧：米其林必比登推薦名店！全程由店員細心分湯烹煮，先喝第一口原味純雞湯、再品嚐手打雞肉丸、最後「雜炊」或「素麵」收尾；單點「唐揚炸雞」外酥多汁極推！</span></td></tr>
+<tr><td><b>16:30–17:30</b></td><td>餐廳步行 3 分至<a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92" rel="noopener">大濠公園</a>東側入口→<a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%20%E7%A6%8F%E5%B2%A1%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%921-8" rel="noopener">星巴克大濠公園店</a>買咖啡→沿湖往南岸看夕陽（1/10 日落約 <b>17:23</b>）→<a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%AE%E8%A6%8B%E5%A0%82%20%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA" rel="noopener">浮見堂</a>湖中島拍照→繞回東側出口<span class="meta">星巴克大濠公園店 07:00–21:00</span></td></tr>
+<tr><td><b>17:30–18:00</b></td><td>移動至福岡塔；替代方案（<b>需事前決定，不可臨時改</b>）：<a href="https://www.google.com/maps/search/?api=1&query=%E8%88%9E%E9%B6%B4%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1%E5%9F%8E%E8%B7%A1%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%9F%8E%E5%86%85" rel="noopener">teamLab 福岡城跡 光ノ祭</a>（舞鶴公園，18:30–22:00、最後入場 21:30，展至 1/11；週日採事前日時指定預約制 ¥2,500／人，預售完售無當日票；若選此案可先於星巴克坐到 18:15 再步行入場）<span class="transit">交通＆省力建議（去福岡塔）：冬天海邊等公車非常冷，強烈建議<b>直接從大濠公園東側叫計程車赴福岡塔（約 10 分、¥1,300–1,600）</b>；搭巴士可於「大濠公園」站搭西鐵巴士 302／W1 往福岡塔方向。<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
+<tr><td><b>18:00–19:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E6%97%A9%E8%89%AF%E5%8C%BA%E7%99%BE%E9%81%93%E6%B5%9C2-3-26" rel="noopener">福岡塔</a>夜景，新年特別點燈至 1/11<span class="meta">展望室 09:30–22:00（最終入場 21:30）｜門票 ¥1,000（護照偶有外國人優惠）｜若想在塔上看夕陽轉藍調夜景，需提早 16:45 上塔</span></td></tr>
+<tr><td><b>19:30–21:00</b></td><td>回天神，自由逛街休息<span class="transit">交通：福岡塔南口搭西鐵巴士 302／W1 直達天神（約 20 分），或搭計程車回天神約 15 分（¥2,000 左右）。</span></td></tr>
+<tr><td><b>21:00–22:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20ShinShin%20%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-19" rel="noopener">ShinShin 天神本店</a>豚骨拉麵＋一口餃子<span class="meta">營業 11:00–03:00（L.O. 02:30）｜週三、第3週二休｜連假週日晚常排 30–60 分（若不想排可改去福岡 PARCO B1F 店至 23:00）</span><span class="tip">必點＆技巧：必點「博多ShinShinらーめん（細麵、選カタ偏硬）」、「焼きらーめん（炒拉麵，名物！）」＋博多一口餃子分食。</span></td></tr>
+<tr><td><b>22:00–22:30</b></td><td>回 THE LIVELY 休息（趕得上 22:30 前可順手拿杯免費生啤） <span class="tag beer">21:30–22:30 Free Beer</span><span class="transit">交通：從 ShinShin 本店步行回 THE LIVELY 約 10–12 分，或搭計程車起跳價 4 分。</span></td></tr>
+</table>
+<div class="rain"><b>大雨備案：</b>大濠公園若下雨，公園內「福岡市美術館（09:30–17:30，看草間彌生大南瓜）」就在湖畔可進場避雨，傍晚視天氣決定上福岡塔（室內展望台看雨景也很有氣氛）或回天神百貨逛街。</div>
+</details></div>
+
+<div class="day" id="d7" data-date="2027-01-11"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/11（一・祝）運河城＋清流公園新商場</h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>10:15–10:30</b></td><td>到<a href="https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E3%82%84%E5%85%BC%E8%99%8E%20%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%B8%A1%E8%BE%BA%E9%80%9A4-9-18" rel="noopener">麵屋兼虎 天神本店</a>排隊 <span class="tag cash">食券機備現金</span><span class="meta">營業 約 10:00–22:00｜無休｜TEL 092-726-6700（國定假日排隊約 30–40 分；想省排隊可改去福岡 PARCO 店）</span><span class="transit">交通：從 THE LIVELY 步行約 12 分，或中洲川端站搭空港線 1 站至天神站步行 5 分（計程車 5 分）。</span></td></tr>
+<tr><td><b>11:00–12:00</b></td><td>濃厚豚骨魚介沾麵午餐<span class="tip">必點＆技巧：招牌「濃厚つけ麺」或「辛辛つけ麺（辣度可選）」；份量偏大，女生選小盛（150g）或並盛（200g）剛好，最後可請店員加「スープ割り（高湯）」把沾醬變熱湯喝！</span></td></tr>
+<tr><td><b>12:00–12:15</b></td><td>移動至<a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%891-2-22" rel="noopener">博多運河城</a><span class="transit">交通：從兼虎步行至「天神南站」搭七隈線 1 站到「櫛田神社前站」（1 號出口步行 3 分），或沿國體道路步行約 12 分。</span></td></tr>
+<tr><td><b>12:15–19:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%891-2-22" rel="noopener">博多運河城</a>逛街補貨＋順逛旁邊 1/9 新開幕的<a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B5%81%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B21%E4%B8%81%E7%9B%AE7-1" rel="noopener">清流公園 Canal Base</a>咖啡休息 <a href="#canal-guide" class="jump-btn" onclick="return jumpTo('canal-guide',event)">↓ 運河城＆清流公園攻略</a><span class="meta">運河城商店 10:00–21:00｜若下午逛完回飯店放東西，剛好可喝 17:30–18:30 住客免費生啤！</span><span class="tip">省力小技巧：清流公園 LUMINA 光影秀 17:00–22:00 每整點都有一場，逛完運河城 18:00 就能順路先看一場，晚上完全不用趕場！</span> <span class="tag beer">17:30–18:30 Free Beer</span></td></tr>
+<tr><td><b>19:00–19:30</b></td><td>搭計程車至餐廳<a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%90%8D%E4%BB%A3%20%E6%B0%B4%E3%81%9F%E3%81%8D%E9%95%B7%E9%87%8E%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%AF%BE%E9%A6%AC%E5%B0%8F%E8%B7%AF1-6" rel="noopener">水たき長野</a><span class="transit">交通：從運河城或 THE LIVELY 搭計程車約 7–10 分（¥800–1,100）。<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
+<tr><td><b>19:30–21:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%90%8D%E4%BB%A3%20%E6%B0%B4%E3%81%9F%E3%81%8D%E9%95%B7%E9%87%8E%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%AF%BE%E9%A6%AC%E5%B0%8F%E8%B7%AF1-6" rel="noopener">水たき長野</a>水炊鍋晚餐（1/11 為成人の日國定假日，請秘書同步確認有無營業；另與 1/10 橙連兩天水炊鍋） <span class="tag wait">秘書電話訂位中</span><span class="meta">營業 12:00–22:00（L.O. 21:30）｜週日定休（國定假日不定）｜TEL 092-281-2200</span><span class="tip">必點＆技巧：百年老店，推薦「ミンチ鍋（帶骨雞肉＋雞肉丸雙拼）」＋自家製橘醋沾醬，另有醋漬雞皮小菜超開胃。</span></td></tr>
+<tr><td><b>21:00–21:40</b></td><td>晚餐後散步：<a href="https://www.google.com/maps/search/?api=1&query=Fuku-Haku%20Deai%20Bridge%20%E7%A6%8F%E5%8D%9A%E3%81%A7%E3%81%82%E3%81%84%E6%A9%8B" rel="noopener">中洲福博であい橋燈飾</a>（點燈 17:00 至 1/12 凌晨 1:00，那珂川倒影超浪漫）<span class="transit">交通：從水たき長野搭計程車 6 分（起跳價）回中洲，或步行約 15 分。</span></td></tr>
+<tr><td><b>22:00–22:10</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B5%81%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B21%E4%B8%81%E7%9B%AE7-1" rel="noopener">中洲清流公園</a>光影秀 LUMINA（17:00–22:00 每整點一場、每場 10 分；若傍晚 18:00 看過，這裡就能直接回飯店！）</td></tr>
+<tr><td><b>22:10–22:30</b></td><td>回 THE LIVELY 最後一晚小酌＋整理大行李 <span class="tag beer">21:30–22:30 Free Beer</span></td></tr>
+</table></details></div>
+
+<div class="day" id="d8" data-date="2027-01-12"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/12（二）返程</h2></summary>
+<table>
+<tr><th style="width:120px">時間</th><th>做什麼</th></tr>
+<tr><td><b>10:00–11:00</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=THE%20LIVELY%20FUKUOKA%20HAKATA%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-2-18" rel="noopener">THE LIVELY FUKUOKA HAKATA</a>退房、行李寄櫃檯（保留一個易開的行李箱拉鍊空間，方便下午裝布丁與明太子託運）</td></tr>
+<tr><td><b>11:00–11:30</b></td><td>移動至<a href="https://www.google.com/maps/search/?api=1&query=%E8%91%89%E9%9A%A0%E3%81%86%E3%81%A9%E3%82%93%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%8D%972-3-32" rel="noopener">葉隱烏龍麵</a><span class="transit">交通＆省力建議：從中洲川端站搭地鐵空港線 2 站到博多站，再從筑紫口步行約 12 分；建議<b>直接從飯店搭計程車約 10 分（¥1,000–1,200）直達店門口</b>，提早 10:55 到較免排上班族午餐人潮！<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
+<tr><td><b>11:30–12:30</b></td><td><a href="https://www.google.com/maps/search/?api=1&query=%E8%91%89%E9%9A%A0%E3%81%86%E3%81%A9%E3%82%93%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%8D%972-3-32" rel="noopener">葉隱烏龍麵</a>午餐 <span class="tag cash">只收現金</span><span class="meta">營業 11:00–15:00／17:00–21:00（麵完提早收）｜週日、國定假日休｜TEL 092-431-3889</span><span class="tip">必點＆技巧：米其林必比登名店！必點「肉ごぼう天うどん（牛肉＋炸牛蒡天婦羅）」或「えび天（炸蝦天）」，博多軟滑烏龍麵吸飽清甜柴魚湯，加點一顆「かしわおにぎり（雞肉飯糰）」絕配！</span></td></tr>
+<tr><td><b>12:30–16:00</b></td><td>補買伴手禮：<a href="https://www.google.com/maps/search/?api=1&query=%E6%B2%BB%E4%B8%80%E9%83%8E%20%E5%8D%9A%E5%A4%9A%E9%98%AA%E6%80%A5" rel="noopener">治一郎</a>布丁、<a href="https://www.google.com/maps/search/?api=1&query=%E5%B3%B6%E6%9C%AC%20%E5%8D%9A%E5%A4%9A%E9%98%AA%E6%80%A5%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%971-1" rel="noopener">島本</a>明太子，博多站周邊最後補貨 <a href="#hakata-guide" class="jump-btn" onclick="return jumpTo('hakata-guide',event)">↓ 博多車站攻略</a><span class="meta">兩家皆位於博多阪急 B1F（10:00–20:00），島本未冷凍現做明太子人氣高建議早點買</span><span class="tip">安檢＆入境必看：<b>布丁（半流質）、明太子抹醬／條狀及保冷劑皆屬超過 100ml 液體／凝膠，必須放託運行李，不可手提過安檢！</b>純明太子屬水產加工品（不含肉類）可合法帶回台灣。</span></td></tr>
+<tr><td><b>16:00–16:30</b></td><td>回 THE LIVELY 取行李（預留 10–15 分開箱把布丁、明太子與保冷劑塞進託運行李，並確認行動電源放隨身包）<span class="transit">交通：從博多站搭空港線 2 站回中洲川端站（3 分），或提大袋直接搭計程車回飯店。</span></td></tr>
+<tr><td><b>16:30–17:00</b></td><td>前往<a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%E6%97%85%E5%AE%A2%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB" rel="noopener">福岡機場國際線航廈</a><span class="transit">交通＆省力建議：提大行李＋伴手禮強烈建議<b>直接請飯店櫃檯叫計程車赴「國際線航廈」</b>（約 15–20 分、¥2,000–2,500），務必亮司機卡確認是「国際線」，免地鐵轉接駁車！<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
+<tr><td><b>17:00–19:55</b></td><td>機場報到（虎航起飛前 45 分關櫃）、出境、免稅店最後補貨（明月堂博多通饅頭、福太郎仙貝、一蘭拉麵禮盒免稅區都有賣）</td></tr>
+<tr><td><b>19:55–21:55</b></td><td>虎航 IT271 福岡→高雄，平安甜蜜回家！</td></tr>
+</table></details></div>
+
+<!-- 延伸區域攻略 -->
+<div class="day" id="hakata-guide"><details open><summary style="cursor:pointer"><h2 style="display:inline">區域攻略：博多車站・由布院・天神・運河城</h2></summary>
+<h3>1. 博多車站攻略</h3>
+<table>
+<tr><th style="width:150px">地點</th><th>逛什麼／買什麼</th></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=AMU%20PLAZA%20%E5%8D%9A%E5%A4%9A%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A3" rel="noopener">AMU PLAZA 博多</a></td><td>1F–5F <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%B3%E3%82%BA%20%E5%8D%9A%E5%A4%9A%E5%BA%97%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A3" rel="noopener">hands手創館</a>、8F<a href="https://www.google.com/maps/search/?api=1&query=Nintendo%20FUKUOKA%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A38F" rel="noopener">任天堂商店</a>（連假留意整理券）、9F–10F くうてん美食街</td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%83%9E%E3%83%AB%E3%82%A4%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%979-1" rel="noopener">0101丸井百貨</a></td><td>1F Imonne 麻糬冰、2F<a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%AF%E3%82%AA%E3%82%AB%20%E5%8D%9A%E5%A4%9A%E3%83%9E%E3%83%AB%E3%82%A42F" rel="noopener">寶可夢中心</a>、3F <a href="https://www.google.com/maps/search/?api=1&query=AINZ%26TULPE%20%E5%8D%9A%E5%A4%9A%E3%83%9E%E3%83%AB%E3%82%A4" rel="noopener">AINZ&amp;TULPE</a>美妝選品</td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%972-1" rel="noopener">博多客運總站</a></td><td>1F 11號乘車處往太宰府旅人號、5F <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%80%E3%82%A4%E3%82%BD%E3%83%BC%20%E5%8D%9A%E5%A4%9A%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB5F" rel="noopener">DAISO</a></td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%A7%85%20MING%20%E3%83%9E%E3%82%A4%E3%83%B3%E3%82%B0" rel="noopener">博多站內 MING</a></td><td>1F 面對筑紫口左邊，伴手禮區：<a href="https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%9C%88%E5%A0%82%20%E5%8D%9A%E5%A4%9A%E9%A7%85%E3%83%9E%E3%82%A4%E3%83%B3%E3%82%B0" rel="noopener">明月堂</a>、<a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%A4%AA%E9%83%8E%20%E5%8D%9A%E5%A4%9A%E9%A7%85%E3%83%9E%E3%82%A4%E3%83%B3%E3%82%B0" rel="noopener">福太郎明太子仙貝</a></td></tr>
+<tr><td>博多站內いっぴん通り（1F）</td><td><a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E6%97%A5%E6%9C%88%E5%B1%8B%20%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%971-1%20JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A31F%20%E3%81%84%E3%81%A3%E3%81%B4%E3%82%93%E9%80%9A%E3%82%8A" rel="noopener">三日月屋博多駅店</a>可頌（日賣6,000個，筑紫口側）、<a href="https://www.google.com/maps/search/?api=1&query=%E3%83%AB%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20LECLERC%20%E5%8D%9A%E5%A4%9A%E9%A7%85%20%E3%81%84%E3%81%A3%E3%81%B4%E3%82%93%E6%9D%B1%E9%80%9A%E3%82%8A1F" rel="noopener">LECLERC HAKATA</a>可麗露</td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%83%87%E3%82%A4%E3%83%88%E3%82%B9" rel="noopener">DEITOS博多</a></td><td>和菓子<a href="https://www.google.com/maps/search/?api=1&query=%E9%88%B4%E6%87%B8%20%E5%8D%9A%E5%A4%9A%E3%83%87%E3%82%A4%E3%83%88%E3%82%B9" rel="noopener">鈴懸</a>：冬季限定草莓大福、一口紅豆餅、紅豆最中餅</td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%976-12" rel="noopener">Yodobashi博多</a></td><td>筑紫口出去，3F <a href="https://www.google.com/maps/search/?api=1&query=GU%20%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E5%8D%9A%E5%A4%9A3F" rel="noopener">GU</a>、4F <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%94%E3%82%A2%20%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E5%8D%9A%E5%A4%9A4F" rel="noopener">Lopia超市</a>（草莓超便宜）</td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%9F%E3%83%A5%E3%82%A8%E3%82%B9%E3%83%88%20%E5%8D%9A%E5%A4%9A%E9%A7%85" rel="noopener">AMU EST</a></td><td>1F 靠近新幹線月台，<a href="https://www.google.com/maps/search/?api=1&query=3COINS%20%E3%82%A2%E3%83%9F%E3%83%A5%E3%82%A8%E3%82%B9%E3%83%88%E5%8D%9A%E5%A4%9A" rel="noopener">3 COINS</a></td></tr>
+</table>
+
+<h3 id="yufuin-guide">2. 由布院逛街＋免預約日歸貸切溫泉攻略（1/7 順遊）</h3>
+<div class="grid2">
+  <div class="mini-card">
+    <b>湯之坪街道必吃小吃</b><br>
+    • <a href="https://www.google.com/maps/search/?api=1&query=Milch%20%E3%83%9F%E3%83%AB%E3%83%92%20%E7%94%B1%E5%B8%83%E9%99%A2" rel="noopener">Milch（ミルヒ）</a>：現烤熱半熟起司蛋糕（1月冷天吃超幸福）<br>
+    • <a href="https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E9%99%A2%20%E9%87%91%E8%B3%9E%E3%82%B3%E3%83%AD%E3%83%83%E3%82%B1" rel="noopener">由布院金賞可樂餅</a>：熱呼呼炸馬鈴薯牛肉可樂餅<br>
+    • <a href="https://www.google.com/maps/search/?api=1&query=SNOOPY%20%E8%8C%B6%E5%B1%8B%20%E7%94%B1%E5%B8%83%E9%99%A2" rel="noopener">SNOOPY 茶屋／Miffy 森之廚房</a>：可愛烘焙與伴手禮<br>
+    • <a href="https://www.google.com/maps/search/?api=1&query=B-speak%20%E7%94%B1%E5%B8%83%E9%99%A2" rel="noopener">B-speak 蛋糕捲</a>：小份 P-roll 常中午前完售，路過可碰運氣
+  </div>
+  <div class="mini-card">
+    <b>蜜月加分：免預約日歸私人溫泉（貸切風呂）</b><br>
+    • <a href="https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E5%AE%BF%20%E3%81%AC%E3%82%8B%E3%81%8B%E3%82%8F%E6%B8%A9%E6%B3%89%20%E7%94%B1%E5%B8%83%E9%99%A2" rel="noopener">御宿 ぬるかわ温泉</a>：<b>金鱗湖旁步行 1 分</b>，現場購票免預約，逛完金鱗湖進去泡 45–60 分超暖胃暖身！<br>
+    • <a href="https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E9%99%A2%20%E6%97%85%E8%8D%98%20%E7%89%A7%E5%A0%B4%E3%81%AE%E5%AE%B6" rel="noopener">旅荘 牧場の家</a>：由布院站步行約 8 分，獨立湯小屋免預約（備現金與小毛巾，現場也可租）
+  </div>
+</div>
+
+<h3 id="tenjin-guide">3. 天神・SOLARIA・大名選物街攻略（1/8、1/10 適用）</h3>
+<div class="mini-card">
+  • <b>天神地下街：</b>全長 590m 歐風石磚地下街，冬天逛街完全免吹冷風；必買東 11 番街「芋屋金次郎」、RINGO 蘋果派、BAKE 起司塔。<br>
+  • <b>SOLARIA PLAZA：</b>日系女裝、生活雜貨、選物與質感咖啡店集中，連通西鐵福岡站與天神地下街。<br>
+  • <b>大名／警固選物街：</b>從天神往西走 5 分即達（1/8 晚餐「肉の山翔」也在這區），集結 Supreme、Stüssy、日系古著、獨立咖啡（如 <a href="https://www.google.com/maps/search/?api=1&query=manu%20coffee%20%E5%A4%A7%E5%90%8D%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E5%90%8D" rel="noopener">manu coffee 大名店</a>／<a href="https://www.google.com/maps/search/?api=1&query=REC%20COFFEE%20%E5%A4%A9%E7%A5%9E%E5%8D%97%E5%BA%97" rel="noopener">REC COFFEE 天神南店</a>）與設計小店，比百貨更好挖寶。
+</div>
+
+<h3 id="canal-guide">4. 博多運河城＋新開幕「清流公園 Canal Base」攻略（1/11 適用）</h3>
+<div class="mini-card">
+  • <b>博多運河城（Canal City）：</b>逛約 2.5–3 小時最舒服——亮點包含 <b>MUJI 旗艦店</b>、<b>橡子共和國（吉卜力）</b>、<b>Jump Shop</b>、<b>Disney Store</b>、<b>ONE PIECE 專賣店</b>、藥妝補貨與中庭整點水舞秀。<br>
+  • <b>清流公園南側廣場「Canal Base」（2027/1/9 盛大新開幕，緊鄰運河城）：</b>1/9–1/11 剛好遇上開幕慶！進駐生義大利麵 <b>Mr.Gentleman</b>、潮流咖啡選物 <b>ballaholic FUKUOKA</b>、人氣漢堡 <b>BRISKSTAND HAKATA</b>；每天 <b>17:00／18:00／19:00／20:00／21:00／22:00</b> 整點演出「LUMINA」10 分鐘光影音樂秀。
+</div>
+</details></div>
+
+<!-- 純現金店家與現金預算表 -->
+<div class="panel" id="cash"><details open><summary style="cursor:pointer"><h2 style="display:inline">純現金店家清單＆日幣現金預算表</h2></summary>
+<p style="font-size:13.5px;color:#555">福岡多數百貨與大餐廳可刷卡，但以下名店與活動<b>只收現金（或食券機現金）</b>，出發前務必先換夠紙鈔與硬幣（交通請優先用 iPhone Suica／ICOCA）：</p>
+<div class="cash-list">
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/6</span><span class="res-name">太宰府表參道小吃（かさの家梅枝餅、小攤）</span></div>
+      <span class="cash-amt">¥1,500–2,500</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">多數現金</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/7</span><span class="res-name">由布まぶし心 駅前支店（豐後牛釜飯）</span></div>
+      <span class="cash-amt">¥6,000–7,500</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">只收現金</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/7</span><span class="res-name">由布院小吃＋日歸貸切溫泉（選配）</span></div>
+      <span class="cash-amt">¥3,000–5,500</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">部分現金</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/8</span><span class="res-name">食堂光（柳橋連合市場海鮮丼）</span></div>
+      <span class="cash-amt">¥4,500–5,500</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">現金／PayPay</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/8</span><span class="res-name">十日惠比須神社「福引」（¥3,000／次）＋御守</span></div>
+      <span class="cash-amt">¥6,000–7,000</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">只收現金</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/11</span><span class="res-name">麵屋兼虎 天神本店（食券機）</span></div>
+      <span class="cash-amt">¥2,500–3,200</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">食券機現金</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">1/12</span><span class="res-name">葉隱烏龍麵（牛蒡天烏龍麵）</span></div>
+      <span class="cash-amt">¥1,800–2,500</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">只收現金</span></div>
+  </div>
+  <div class="cash-card">
+    <div class="cash-top">
+      <div class="res-main"><span class="res-time">全程</span><span class="res-name">部分計程車、扭蛋、投幣置物櫃、賽錢箱備用</span></div>
+      <span class="cash-amt">¥8,000–12,000</span>
+    </div>
+    <div class="cash-bot"><span>付款限制</span><span class="tag cash">零錢備用</span></div>
+  </div>
+  <div class="cash-total">
+    <span>2 人必備現金合計建議（寬裕防手滑）</span>
+    <span class="cash-amt" style="font-size:15.5px">¥35,000–50,000</span>
+  </div>
+</div>
+</details></div>
+
+<!-- 大字日文地址卡 -->
+<div class="panel" id="taxi"><details open><summary style="cursor:pointer"><h2 style="display:inline">給計程車司機看：大字日文地址卡</h2></summary>
+<p style="font-size:13.5px;color:#555">上車直接把手機螢幕亮給司機看（禮貌說一句「ここまでお願いします / Koko made onegaishimasu」即可），點右上「複製」可貼進叫車 App（GO／Uber）：</p>
+<div class="taxi-grid">
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市博多区博多駅中央街4-10 マースガーデンホテル博多')">複製</button>
+    <div class="taxi-label">1/5–1/7 住宿飯店（博多站筑紫口）</div>
+    <div class="taxi-jp">マースガーデンホテル博多</div>
+    <div class="taxi-addr">〒812-0012 福岡県福岡市博多区博多駅中央街4-10</div>
+    <div class="taxi-tel">TEL：092-434-1311</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市博多区中洲5-2-18 THE LIVELY 福岡博多')">複製</button>
+    <div class="taxi-label">1/7–1/12 住宿飯店（中洲川端）</div>
+    <div class="taxi-jp">THE LIVELY 福岡博多</div>
+    <div class="taxi-addr">〒810-0801 福岡県福岡市博多区中洲5-2-18</div>
+    <div class="taxi-tel">TEL：092-262-2009</div>
+  </div>
+  <div class="taxi-card airport">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡空港 国際線旅客ターミナル 福岡県福岡市博多区青木739')">複製</button>
+    <div class="taxi-label" style="color:#a72c20">1/12 返程機場 — 務必確認「國際線」！</div>
+    <div class="taxi-jp" style="color:#a72c20">福岡空港【国際線】旅客ターミナル</div>
+    <div class="taxi-addr">福岡県福岡市博多区青木739（※国内線ではありません）</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市博多区博多駅前3-26-5 博多もつ鍋前田屋 博多店')">複製</button>
+    <div class="taxi-label">1/6 晚餐・牛腸鍋</div>
+    <div class="taxi-jp">博多もつ鍋前田屋 博多店</div>
+    <div class="taxi-addr">〒812-0011 福岡県福岡市博多区博多駅前3-26-5</div>
+    <div class="taxi-tel">TEL：092-482-8558</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市博多区中洲3-7-4 すきやき・しゃぶしゃぶ にしやま')">複製</button>
+    <div class="taxi-label">1/7 晚餐・壽喜燒</div>
+    <div class="taxi-jp">すきやき・しゃぶしゃぶ にしやま</div>
+    <div class="taxi-addr">〒810-0801 福岡県福岡市博多区中洲3-7-4</div>
+    <div class="taxi-tel">TEL：092-291-9121</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市中央区大名1-1-17 美和ビル2F 肉の山翔')">複製</button>
+    <div class="taxi-label">1/8 晚餐・燒肉（大名）</div>
+    <div class="taxi-jp">肉の山翔</div>
+    <div class="taxi-addr">〒810-0041 福岡県福岡市中央区大名1-1-17 美和ビル2F</div>
+    <div class="taxi-tel">TEL：092-401-1029</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市中央区大手門1-8-14 博多水炊き専門 橙')">複製</button>
+    <div class="taxi-label">1/10 午餐・水炊鍋（大濠公園旁）</div>
+    <div class="taxi-jp">博多水炊き専門 橙（だいだい）</div>
+    <div class="taxi-addr">〒810-0074 福岡県福岡市中央区大手門1-8-14</div>
+    <div class="taxi-tel">TEL：092-726-0012</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市早良区百道浜2-3-26 福岡タワー')">複製</button>
+    <div class="taxi-label">1/10 夜景・福岡塔</div>
+    <div class="taxi-jp">福岡タワー</div>
+    <div class="taxi-addr">〒814-0001 福岡県福岡市早良区百道浜2-3-26</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市博多区対馬小路1-6 水たき長野')">複製</button>
+    <div class="taxi-label">1/11 晚餐・水炊鍋</div>
+    <div class="taxi-jp">博多水たき長野</div>
+    <div class="taxi-addr">〒812-0020 福岡県福岡市博多区対馬小路1-6</div>
+    <div class="taxi-tel">TEL：092-281-2200</div>
+  </div>
+  <div class="taxi-card">
+    <button class="copy-btn" type="button" onclick="copyText(this,'福岡県福岡市博多区博多駅南2-3-32 葉隠うどん')">複製</button>
+    <div class="taxi-label">1/12 午餐・烏龍麵</div>
+    <div class="taxi-jp">葉隠うどん</div>
+    <div class="taxi-addr">〒812-0016 福岡県福岡市博多区博多駅南2-3-32</div>
+    <div class="taxi-tel">TEL：092-431-3889</div>
+  </div>
+</div>
+</details></div>
+
+<!-- 緊急聯絡小卡 -->
+<div class="panel warn" id="emergency"><details><summary style="cursor:pointer"><h2 style="display:inline">緊急聯絡小卡（離線備查）</h2></summary>
+<div class="em-grid">
+  <div class="em-box">
+    <b>日本警察／救護車・火警</b>
+    <div class="em-num">110 ／ 119</div>
+    <div style="font-size:12.5px;color:#555">警察報案 110｜救護車與火警 119</div>
+  </div>
+  <div class="em-box">
+    <b>台北駐福岡辦事處（急難救助）</b>
+    <div class="em-num">090-1922-9740</div>
+    <div style="font-size:12.5px;color:#555">日本境內直撥（僅限重大急難）<br>上班時間總機：092-734-2810<br>地址：福岡市中央区桜坂3-12-42</div>
+  </div>
+  <div class="em-box">
+    <b>JNTO 訪日外國人 24H 熱線</b>
+    <div class="em-num">050-3816-2787</div>
+    <div style="font-size:12.5px;color:#555">提供中文緊急醫療與旅遊協助</div>
+  </div>
+  <div class="em-box">
+    <b>兩間住宿飯店電話</b>
+    <div style="font-size:13.5px;margin-top:6px;line-height:1.8">
+      • <b>Mars Garden：</b>092-434-1311<br>
+      • <b>THE LIVELY（現地）：</b>092-262-2009<br>
+      • <b>THE LIVELY（訂房）：</b>050-3138-2071
+    </div>
+  </div>
+</div>
+</details></div>
+
+</div>
+<button type="button" class="back-fab" id="backFab" onclick="goBack()">↩ 回到剛剛位置</button>
+<script>
+(function(){
+  const KEY = 'fukuoka_honeymoon_2027_checks_v1';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) { saved = {}; }
+  const items = document.querySelectorAll('#checklist li');
+  function persist(){
+    const data = {};
+    items.forEach(li => { data[li.dataset.id] = li.querySelector('input').checked; });
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch(e){}
+  }
+  items.forEach(li => {
+    const cb = li.querySelector('input');
+    if (saved[li.dataset.id]) { cb.checked = true; li.classList.add('done'); }
+    li.addEventListener('click', e => {
+      if (e.target !== cb) cb.checked = !cb.checked;
+      li.classList.toggle('done', cb.checked);
+      persist();
+    });
+  });
+  window.resetChecks = function(){
+    items.forEach(li => { li.querySelector('input').checked = false; li.classList.remove('done'); });
+    try { localStorage.removeItem(KEY); } catch(e){}
+  };
+  window.toggleAll = function(open){
+    document.querySelectorAll('.day > details, .panel > details').forEach(d => d.open = open);
+  };
+  let lastY = null;
+  const backFab = document.getElementById('backFab');
+  function getScrollY(){
+    return window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+  }
+  window.jumpTo = function(id, e){
+    if (e) e.preventDefault();
+    var target = document.getElementById(id);
+    if (!target) return false;
+    lastY = getScrollY();
+    if (backFab) backFab.classList.add('show');
+    var node = target;
+    while (node) {
+      if (node.tagName === 'DETAILS') node.open = true;
+      node = node.parentElement;
+    }
+    for (var i = 0; i < target.children.length; i++) {
+      if (target.children[i].tagName === 'DETAILS') {
+        target.children[i].open = true;
+        break;
+      }
+    }
+    var nav = document.querySelector('.nav');
+    var offset = (nav ? nav.getBoundingClientRect().height : 52) + 8;
+    var y = Math.max(0, Math.round(target.getBoundingClientRect().top + getScrollY() - offset));
+    window.scrollTo(0, y);
+    if (document.scrollingElement) document.scrollingElement.scrollTop = y;
+    document.documentElement.scrollTop = y;
+    document.body.scrollTop = y;
+    if (Math.abs(target.getBoundingClientRect().top - offset) > 80) {
+      target.scrollIntoView(true);
+      window.scrollBy(0, -offset);
+    }
+    target.classList.remove('jump-flash');
+    void target.offsetWidth;
+    target.classList.add('jump-flash');
+    return false;
+  };
+  window.goBack = function(){
+    if (lastY !== null) {
+      window.scrollTo(0, lastY);
+      if (document.scrollingElement) document.scrollingElement.scrollTop = lastY;
+      lastY = null;
+    }
+    if (backFab) backFab.classList.remove('show');
+  };
+  window.focusToday = function(){
+    const now = new Date();
+    const y = now.getFullYear();
+    const m = String(now.getMonth()+1).padStart(2,'0');
+    const d = String(now.getDate()).padStart(2,'0');
+    const today = `${y}-${m}-${d}`;
+    const target = document.querySelector(`.day[data-date="${today}"]`);
+    if (!target) {
+      toggleAll(true);
+      alert('目前日期（' + today + '）不在 2027/01/05–01/12 行程期間，已為你展開全部行程！');
+      return;
+    }
+    toggleAll(false);
+    target.querySelector('details').open = true;
+    jumpTo(target.id);
+  };
+  window.copyText = function(btn, text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => {
+        const old = btn.textContent; btn.textContent = '已複製✓';
+        setTimeout(() => btn.textContent = old, 1400);
+      });
+    } else {
+      const ta = document.createElement('textarea'); ta.value = text;
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy');
+      document.body.removeChild(ta);
+      const old = btn.textContent; btn.textContent = '已複製✓';
+      setTimeout(() => btn.textContent = old, 1400);
+    }
+  };
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  }
+})();
+</script>
+</body></html>
