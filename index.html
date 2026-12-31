@@ -55,6 +55,19 @@ h1{text-align:center;color:var(--brand);letter-spacing:2px;margin:8px 0 6px;font
 .tel-pill:active{background:#e7f2f7}
 .cash-amt{font-size:14px;font-weight:700;color:#8a3b2e;white-space:nowrap;flex:0 0 auto}
 .cash-total{background:#fdf3eb;border:1.5px solid #d9a07e;border-radius:12px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:700;color:#5a2d20}
+.flight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:10px}
+.flight-card{background:#faf8f5;border:1px solid #d9e7ee;border-left:4px solid #175a7a;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.65}
+.flight-card.ret{border-left-color:#c96f4a;border-color:#ead9cd}
+.flight-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px}
+.flight-badge{font-size:12px;font-weight:700;color:#fff;background:#175a7a;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.flight-card.ret .flight-badge{background:#8a3b2e}
+.flight-date{font-size:13px;font-weight:700;color:#5a2d20}
+.flight-route{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 8px;padding:8px 10px;background:#fff;border:1px solid #ece3d8;border-radius:10px}
+.flight-pt{text-align:center;min-width:68px}
+.flight-time{font-size:18px;font-weight:800;color:#111;line-height:1.2}
+.flight-code{font-size:12px;font-weight:600;color:#666;margin-top:2px}
+.flight-arrow{flex:1;text-align:center;font-size:11.5px;color:#777;border-bottom:1.5px dashed #c6b6a5;padding-bottom:3px;white-space:nowrap}
+.flight-meta{font-size:12.5px;color:#444;line-height:1.6}
 p{margin:6px 0;line-height:1.7} b{color:#5a2d20}
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;margin-top:8px}
 th,td{padding:9px 10px;border-bottom:1px solid #eee;text-align:left;font-size:14px;vertical-align:top}
@@ -108,6 +121,7 @@ details:not([open])>summary h2::before{content:"▸ "}
 </style></head><body>
 <nav class="nav" aria-label="快速導覽">
   <a href="#overview" onclick="return jumpTo('overview',event)">總覽</a>
+  <a href="#flights" class="nav-em" onclick="return jumpTo('flights',event)">航班</a>
   <a href="#tickets" class="nav-em" onclick="return jumpTo('tickets',event)">取票</a>
   <a href="#d1" onclick="return jumpTo('d1',event)">1/5</a>
   <a href="#d2" onclick="return jumpTo('d2',event)">1/6</a>
@@ -133,6 +147,48 @@ details:not([open])>summary h2::before{content:"▸ "}
   <button class="btn" type="button" onclick="focusToday()">只展開今天</button>
   <button class="btn" type="button" onclick="window.print()">列印／存PDF</button>
 </div>
+
+<div class="panel" id="flights"><details open><summary style="cursor:pointer"><h2 style="display:inline">航班資訊（台灣虎航）</h2></summary>
+<div class="flight-grid">
+  <div class="flight-card">
+    <div class="flight-head">
+      <span class="flight-badge">去程 IT270</span>
+      <span class="flight-date">2027/01/05（二）</span>
+    </div>
+    <div class="flight-route">
+      <div class="flight-pt"><div class="flight-time">15:25</div><div class="flight-code">高雄 KHH</div></div>
+      <div class="flight-arrow">2h 30m →</div>
+      <div class="flight-pt"><div class="flight-time">18:55</div><div class="flight-code">福岡 FUK</div></div>
+    </div>
+    <div class="flight-meta">
+      • <b>報到櫃檯：</b>12:55 開櫃｜<b>14:40 關櫃</b>（起飛前 45 分）<br>
+      • <b>行李：</b>手提 2 件合計 <b>≤10 kg</b>（54×38×23cm＋隨身包）<br>
+      • <b>託運：</b>15 kg（其中 1 人訂單額度，另一位請核對確認單）
+    </div>
+  </div>
+  <div class="flight-card ret">
+    <div class="flight-head">
+      <span class="flight-badge">回程 IT271</span>
+      <span class="flight-date">2027/01/12（二）</span>
+    </div>
+    <div class="flight-route">
+      <div class="flight-pt"><div class="flight-time">19:55</div><div class="flight-code">福岡 FUK</div></div>
+      <div class="flight-arrow">3h 00m →</div>
+      <div class="flight-pt"><div class="flight-time">21:55</div><div class="flight-code">高雄 KHH</div></div>
+    </div>
+    <div class="flight-meta">
+      • <b>報到櫃檯：</b>17:25 開櫃｜<b>19:10 關櫃</b>（起飛前 45 分）<br>
+      • <b>行李：</b>手提 2 件合計 <b>≤10 kg</b>（54×38×23cm＋隨身包）<br>
+      • <b>託運：</b>25 kg（其中 1 人訂單額度，另一位請核對確認單）
+    </div>
+  </div>
+</div>
+<div class="note" style="margin-top:10px;font-size:13px">
+  • <b>打包提醒：</b>治一郎布丁、島本明太子抹醬／條狀與保冷劑皆屬超過 100ml 液體／凝膠，<b>務必放託運行李</b>；行動電源請隨身攜帶。<br>
+  • <b>保險提醒：</b>因部分票款以抵用券折抵，信用卡贈送旅平／不便險可能不適用，建議出發前確認或另保含法定傳染病之旅平險。<br>
+  • 訂位代號、座位與電子確認單為個人資料，請於出發前存至手機 Email／相簿備查。
+</div>
+</details></div>
 
 <div class="panel warn" id="tickets"><details open><summary style="cursor:pointer"><h2 style="display:inline">JR 取票提醒＆交通票券重點</h2></summary>
 <div class="note" style="margin-top:10px">
@@ -265,7 +321,7 @@ details:not([open])>summary h2::before{content:"▸ "}
 <div class="day" id="d1" data-date="2027-01-05"><details open><summary style="cursor:pointer"><h2 style="display:inline">1/5（二）抵達福岡</h2></summary>
 <table>
 <tr><th style="width:120px">時間</th><th>做什麼</th></tr>
-<tr><td><b>15:25–18:55</b></td><td>虎航 IT270 高雄→福岡（建議 13:00 前抵高雄小港機場完成報到）</td></tr>
+<tr><td><b>15:25–18:55</b></td><td>虎航 <b>IT270</b> 高雄 KHH → 福岡 FUK（12:55 開櫃、<b>14:40 關櫃</b>；建議 13:00 前抵小港機場） <a href="#flights" class="jump-inline" onclick="return jumpTo('flights',event)">→看航班卡</a></td></tr>
 <tr><td><b>18:55–19:40</b></td><td>入境、領行李後直奔飯店<span class="transit">交通＆省力建議：至國際線航廈 1F 計程車乘車處（A／C 乘車場，<a href="https://www.fukuoka-airport.jp/tw/access/taxi.html" rel="noopener">官網位置圖</a>）直接搭計程車到 Mars Garden（約 12–15 分、¥1,500–2,000）；搭地鐵須先坐免費接駁車去國內線再轉地鐵，拉行李不划算。<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
 <tr><td><b>19:40–20:10</b></td><td>抵達<a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%BC%E3%82%B9%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%E5%8D%9A%E5%A4%9A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%974-10" rel="noopener">Mars Garden Hotel Hakata</a>辦理入住、放行李<span class="meta">就在博多站筑紫口步行1分｜TEL 092-434-1311（飯店已回信確認 1/7 退房當日可免費寄放行李；體力夠可順便走 2 分去 JR九州綠色售票機先領 1/7 車票）</span></td></tr>
 <tr><td><b>20:10–20:30</b></td><td>前往<a href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%8F%E5%B1%8B%20%E7%A5%87%E5%9C%92%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E7%A5%87%E5%9C%92%E7%94%BA2-8" rel="noopener">かわ屋祇園</a><span class="transit">交通：從飯店步行約 12–15 分；若下飛機太累或下雨，搭地下鐵七隈線從「博多站」1 站到「櫛田神社前站」步行 1 分，或搭計程車 5 分（起跳價約 ¥600–800）。</span></td></tr>
@@ -384,8 +440,8 @@ details:not([open])>summary h2::before{content:"▸ "}
 <tr><td><b>12:30–16:00</b></td><td>補買伴手禮：<a href="https://www.google.com/maps/search/?api=1&query=%E6%B2%BB%E4%B8%80%E9%83%8E%20%E5%8D%9A%E5%A4%9A%E9%98%AA%E6%80%A5" rel="noopener">治一郎</a>布丁、<a href="https://www.google.com/maps/search/?api=1&query=%E5%B3%B6%E6%9C%AC%20%E5%8D%9A%E5%A4%9A%E9%98%AA%E6%80%A5%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%971-1" rel="noopener">島本</a>明太子，博多站周邊最後補貨 <a href="#hakata-guide" class="jump-btn" onclick="return jumpTo('hakata-guide',event)">↓ 博多車站攻略</a><span class="meta">兩家皆位於博多阪急 B1F（10:00–20:00），島本未冷凍現做明太子人氣高建議早點買</span><span class="tip">安檢＆入境必看：<b>布丁（半流質）、明太子抹醬／條狀及保冷劑皆屬超過 100ml 液體／凝膠，必須放託運行李，不可手提過安檢！</b>純明太子屬水產加工品（不含肉類）可合法帶回台灣。</span></td></tr>
 <tr><td><b>16:00–16:30</b></td><td>回 THE LIVELY 取行李（預留 10–15 分開箱把布丁、明太子與保冷劑塞進託運行李，並確認行動電源放隨身包）<span class="transit">交通：從博多站搭空港線 2 站回中洲川端站（3 分），或提大袋直接搭計程車回飯店。</span></td></tr>
 <tr><td><b>16:30–17:00</b></td><td>前往<a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%E6%97%85%E5%AE%A2%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB" rel="noopener">福岡機場國際線航廈</a><span class="transit">交通＆省力建議：提大行李＋伴手禮強烈建議<b>直接請飯店櫃檯叫計程車赴「國際線航廈」</b>（約 15–20 分、¥2,000–2,500），務必亮司機卡確認是「国際線」，免地鐵轉接駁車！<a href="#taxi" class="jump-inline" onclick="return jumpTo('taxi',event)">→亮司機卡</a></span></td></tr>
-<tr><td><b>17:00–19:55</b></td><td>機場報到（虎航起飛前 45 分關櫃）、出境、免稅店最後補貨（明月堂博多通饅頭、福太郎仙貝、一蘭拉麵禮盒免稅區都有賣）</td></tr>
-<tr><td><b>19:55–21:55</b></td><td>虎航 IT271 福岡→高雄，平安甜蜜回家！</td></tr>
+<tr><td><b>17:00–19:55</b></td><td>機場報到（<b>17:25 開櫃、19:10 關櫃</b>）、出境、免稅店最後補貨（明月堂博多通饅頭、福太郎仙貝、一蘭拉麵禮盒免稅區都有賣） <a href="#flights" class="jump-inline" onclick="return jumpTo('flights',event)">→看航班卡</a></td></tr>
+<tr><td><b>19:55–21:55</b></td><td>虎航 <b>IT271</b> 福岡 FUK → 高雄 KHH，平安甜蜜回家！</td></tr>
 </table></details></div>
 
 <!-- 延伸區域攻略 -->
